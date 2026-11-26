@@ -1,0 +1,198 @@
+# Calmora Alexa-Steuerung
+# Voraussetzung: "Alexa Media Player" (HACS-Integration) ist eingerichtet.
+#
+# Installation:
+#   1. In configuration.yaml (falls noch nicht vorhanden):
+#        homeassistant:
+#          packages: !include_dir_named packages
+#   2. Diese Datei nach /config/packages/calmora_alexa.yaml kopieren
+#   3. Home Assistant neu starten
+#
+# Danach gibt es:
+#   script.alexa_senden  -> ein Skript für alles (Befehl, Sprechen, Ansage, Routine, Sound)
+#   Helfer für das Dashboard (Gerät wählen, Text eintippen, Senden-Knopf)
+
+input_text:
+  alexa_text:
+    name: Alexa Text
+    icon: mdi:message-text-outline
+    max: 255
+    initial: ""
+
+input_select:
+  alexa_geraet:
+    name: Alexa Gerät
+    icon: mdi:speaker
+    options:
+      - "Alle Geräte"
+  alexa_modus:
+    name: Alexa Modus
+    icon: mdi:tune-variant
+    options:
+      - "Befehl"
+      - "Sprechen"
+      - "Ansage"
+      - "Routine"
+      - "Sound"
+    initial: "Befehl"
+
+automation:
+  - id: calmora_alexa_geraeteliste
+    alias: "Alexa: Geräteliste aktualisieren"
+    description: Füllt die Geräteauswahl automatisch mit allen Echo-Geräten.
+    mode: restart
+    triggers:
+      - trigger: homeassistant
+        event: start
+      - trigger: time_pattern
+        hours: "/6"
+      - trigger: event
+        event_type: automation_reloaded
+    actions:
+      - delay: "00:00:20"
+      - action: input_select.set_options
+        target:
+          entity_id: input_select.alexa_geraet
+        data:
+          options: >
+            {% set ns = namespace(n=['Alle Geräte']) %}
+            {% for e in integration_entities('alexa_media') | select('match', 'media_player\\.') %}
+              {% set ns.n = ns.n + [state_attr(e, 'friendly_name') or e] %}
+            {% endfor %}
+            {{ ns.n | unique | list }}
+
+script:
+  alexa_senden:
+    alias: "Alexa: Senden"
+    description: >
+      Schickt Text an Alexa. Modus "Befehl" führt den Text aus, als hättest du
+      ihn zu Alexa gesagt (z.B. "Schalte das Licht im Wohnzimmer aus",
+      "Wie wird das Wetter morgen", "Spiele Radio Bob").
+    icon: mdi:account-voice
+    mode: queued
+    max: 10
+    fields:
+      text:
+        name: Text
+        description: Befehl, Satz, Routinen-Name oder Sound-ID
+        required: true
+        example: "Wie spät ist es"
+        selector:
+          text:
+      ziel:
+        name: Echo-Gerät(e)
+        description: Leer lassen = alle Echo-Geräte
+        selector:
+          entity:
+            integration: alexa_media
+            domain: media_player
+            multiple: true
+      modus:
+        name: Modus
+        default: Befehl
+        selector:
+          select:
+            options:
+              - Befehl
+              - Sprechen
+              - Ansage
+              - Routine
+              - Sound
+      lautstaerke:
+        name: Lautstärke (optional)
+        description: Setzt die Lautstärke vorher (0-100). Leer = unverändert.
+        selector:
+          number:
+            min: 0
+            max: 100
+            step: 5
+            unit_of_measurement: "%"
+    variables:
+      alle: >
+        {{ integration_entities('alexa_media') | select('match', 'media_player\\.')
+           | reject('search', 'this_device|_app$') | list }}
+      geraete: >
+        {% if ziel is defined and ziel %}
+          {{ [ziel] | flatten if ziel is string else ziel }}
+        {% else %}
+          {{ alle }}
+        {% endif %}
+      m: "{{ modus | default('Befehl') }}"
+    sequence:
+      - condition: template
+        value_template: "{{ text | default('') | trim | length > 0 and geraete | count > 0 }}"
+      - if:
+          - condition: template
+            value_template: "{{ lautstaerke is defined and lautstaerke not in [none, ''] }}"
+        then:
+          - action: media_player.volume_set
+            target:
+              entity_id: "{{ geraete }}"
+            data:
+              volume_level: "{{ (lautstaerke | float(50)) / 100 }}"
+      - choose:
+          - conditions: "{{ m == 'Sprechen' }}"
+            sequence:
+              - action: notify.alexa_media
+                data:
+                  message: "{{ text }}"
+                  target: "{{ geraete }}"
+                  data:
+                    type: tts
+          - conditions: "{{ m == 'Ansage' }}"
+            sequence:
+              - action: notify.alexa_media
+                data:
+                  message: "{{ text }}"
+                  target: "{{ geraete }}"
+                  data:
+                    type: announce
+                    method: all
+          - conditions: "{{ m == 'Routine' }}"
+            sequence:
+              # Routine nur auf einem Gerät auslösen, sonst läuft sie mehrfach
+              - action: media_player.play_media
+                target:
+                  entity_id: "{{ geraete[0] }}"
+                data:
+                  media_content_type: routine
+                  media_content_id: "{{ text }}"
+          - conditions: "{{ m == 'Sound' }}"
+            sequence:
+              - action: media_player.play_media
+                target:
+                  entity_id: "{{ geraete }}"
+                data:
+                  media_content_type: sound
+                  media_content_id: "{{ text }}"
+        default:
+          # Befehl: wird ausgeführt, als hätte man ihn zu Alexa gesagt
+          - action: media_player.play_media
+            target:
+              # ohne Zielauswahl nur auf einem Echo, sonst würde der Befehl mehrfach laufen
+              entity_id: "{{ geraete if (ziel is defined and ziel) else geraete[:1] }}"
+            data:
+              media_content_type: custom
+              media_content_id: "{{ text }}"
+
+  alexa_dashboard_senden:
+    alias: "Alexa: Aus Dashboard senden"
+    icon: mdi:send
+    mode: queued
+    sequence:
+      - variables:
+          auswahl: "{{ states('input_select.alexa_geraet') }}"
+          ziel: >
+            {% if auswahl == 'Alle Geräte' %}[]{% else %}
+            {{ integration_entities('alexa_media') | select('match', 'media_player\\.')
+               | select('is_state_attr', 'friendly_name', auswahl) | list }}{% endif %}
+      - action: script.alexa_senden
+        data:
+          text: "{{ states('input_text.alexa_text') }}"
+          modus: "{{ states('input_select.alexa_modus') }}"
+          ziel: "{{ ziel }}"
+      - action: input_text.set_value
+        target:
+          entity_id: input_text.alexa_text
+        data:
+          value: ""

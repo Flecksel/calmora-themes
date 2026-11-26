@@ -1,0 +1,306 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1010 690" font-family="Segoe UI, Roboto, sans-serif"><rect width="1010" height="690" rx="20" fill="#F2F3F5"/>
+  <g transform="translate(18,18)">
+    <rect width="230" height="150" rx="16" fill="#EEF2F4" stroke="#D3DCE2"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#202B33">Calmora Ocean</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#576774">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFDFE" stroke="#D3DCE2"/>
+    <circle cx="34" cy="58" r="12" fill="#2F7F9E" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#2F7F9E"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#202B33" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#576774" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#2F7F9E"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D3DCE2"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D3DCE2"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#2F7F9E"/>
+    <circle cx="200" cy="59" r="8" fill="#E08A5C"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D3DCE2"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#2F7F9E"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFDFE"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#576774" opacity="0.7"/>
+  </g>
+  <g transform="translate(266,18)">
+    <rect width="230" height="150" rx="16" fill="#161C20" stroke="#33404A"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E3E8ED">Calmora Ocean</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A0AEB9">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#222A31" stroke="#33404A"/>
+    <circle cx="34" cy="58" r="12" fill="#6DB8D4" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#6DB8D4"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E3E8ED" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A0AEB9" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#6DB8D4"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#222A31" stroke="#33404A"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#33404A"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#6DB8D4"/>
+    <circle cx="200" cy="59" r="8" fill="#F0A57E"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#222A31" stroke="#33404A"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#6DB8D4"/>
+    <circle cx="147" cy="113" r="5" fill="#222A31"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A0AEB9" opacity="0.7"/>
+  </g>
+  <g transform="translate(514,18)">
+    <rect width="230" height="150" rx="16" fill="#F0F2F2" stroke="#D6DCDE"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#242C2E">Calmora Sage</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#5C686E">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFEFD" stroke="#D6DCDE"/>
+    <circle cx="34" cy="58" r="12" fill="#58866A" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#58866A"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#242C2E" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#5C686E" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#58866A"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFEFD" stroke="#D6DCDE"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D6DCDE"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#58866A"/>
+    <circle cx="200" cy="59" r="8" fill="#C08A4E"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFEFD" stroke="#D6DCDE"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#58866A"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFEFD"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#5C686E" opacity="0.7"/>
+  </g>
+  <g transform="translate(762,18)">
+    <rect width="230" height="150" rx="16" fill="#181C1D" stroke="#374143"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E4E9EA">Calmora Sage</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A4AFB4">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#242B2D" stroke="#374143"/>
+    <circle cx="34" cy="58" r="12" fill="#8EBF9F" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#8EBF9F"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E4E9EA" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A4AFB4" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#8EBF9F"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#242B2D" stroke="#374143"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#374143"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#8EBF9F"/>
+    <circle cx="200" cy="59" r="8" fill="#DDB07A"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#242B2D" stroke="#374143"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#8EBF9F"/>
+    <circle cx="147" cy="113" r="5" fill="#242B2D"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A4AFB4" opacity="0.7"/>
+  </g>
+  <g transform="translate(18,186)">
+    <rect width="230" height="150" rx="16" fill="#F1F1F5" stroke="#D8DAE4"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#272835">Calmora Lavender</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#606476">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFDFE" stroke="#D8DAE4"/>
+    <circle cx="34" cy="58" r="12" fill="#7563B0" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#7563B0"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#272835" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#606476" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#7563B0"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D8DAE4"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D8DAE4"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#7563B0"/>
+    <circle cx="200" cy="59" r="8" fill="#D07C8E"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D8DAE4"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#7563B0"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFDFE"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#606476" opacity="0.7"/>
+  </g>
+  <g transform="translate(266,186)">
+    <rect width="230" height="150" rx="16" fill="#191A21" stroke="#3A3D4B"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E6E7ED">Calmora Lavender</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A6ABBA">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#262832" stroke="#3A3D4B"/>
+    <circle cx="34" cy="58" r="12" fill="#AA9CE0" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#AA9CE0"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E6E7ED" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A6ABBA" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#AA9CE0"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#262832" stroke="#3A3D4B"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#3A3D4B"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#AA9CE0"/>
+    <circle cx="200" cy="59" r="8" fill="#EAA2B1"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#262832" stroke="#3A3D4B"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#AA9CE0"/>
+    <circle cx="147" cy="113" r="5" fill="#262832"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A6ABBA" opacity="0.7"/>
+  </g>
+  <g transform="translate(514,186)">
+    <rect width="230" height="150" rx="16" fill="#F3F1F1" stroke="#DDDADB"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#2D292A">Calmora Sand</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#676569">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FEFDFD" stroke="#DDDADB"/>
+    <circle cx="34" cy="58" r="12" fill="#B06C48" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#B06C48"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#2D292A" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#676569" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#B06C48"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FEFDFD" stroke="#DDDADB"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#DDDADB"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#B06C48"/>
+    <circle cx="200" cy="59" r="8" fill="#4F8C8A"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FEFDFD" stroke="#DDDADB"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#B06C48"/>
+    <circle cx="147" cy="113" r="5" fill="#FEFDFD"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#676569" opacity="0.7"/>
+  </g>
+  <g transform="translate(762,186)">
+    <rect width="230" height="150" rx="16" fill="#1D1B1B" stroke="#413E40"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E9E7E8">Calmora Sand</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#ACACB0">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#2B292A" stroke="#413E40"/>
+    <circle cx="34" cy="58" r="12" fill="#E2A47F" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#E2A47F"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E9E7E8" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#ACACB0" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#E2A47F"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#2B292A" stroke="#413E40"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#413E40"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#E2A47F"/>
+    <circle cx="200" cy="59" r="8" fill="#7FC2BF"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#2B292A" stroke="#413E40"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#E2A47F"/>
+    <circle cx="147" cy="113" r="5" fill="#2B292A"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#ACACB0" opacity="0.7"/>
+  </g>
+  <g transform="translate(18,354)">
+    <rect width="230" height="150" rx="16" fill="#F3F1F3" stroke="#DDD9DF"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#2D272F">Calmora Rose</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#67636F">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FEFDFD" stroke="#DDD9DF"/>
+    <circle cx="34" cy="58" r="12" fill="#B05874" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#B05874"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#2D272F" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#67636F" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#B05874"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FEFDFD" stroke="#DDD9DF"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#DDD9DF"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#B05874"/>
+    <circle cx="200" cy="59" r="8" fill="#5E8FB0"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FEFDFD" stroke="#DDD9DF"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#B05874"/>
+    <circle cx="147" cy="113" r="5" fill="#FEFDFD"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#67636F" opacity="0.7"/>
+  </g>
+  <g transform="translate(266,354)">
+    <rect width="230" height="150" rx="16" fill="#1D1A1E" stroke="#413D46"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E9E7EB">Calmora Rose</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#ACABB6">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#2B282E" stroke="#413D46"/>
+    <circle cx="34" cy="58" r="12" fill="#E59BB1" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#E59BB1"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E9E7EB" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#ACABB6" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#E59BB1"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#2B282E" stroke="#413D46"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#413D46"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#E59BB1"/>
+    <circle cx="200" cy="59" r="8" fill="#8FBEDD"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#2B282E" stroke="#413D46"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#E59BB1"/>
+    <circle cx="147" cy="113" r="5" fill="#2B282E"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#ACABB6" opacity="0.7"/>
+  </g>
+  <g transform="translate(514,354)">
+    <rect width="230" height="150" rx="16" fill="#F0F1F3" stroke="#D6DADF"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#24292F">Calmora Graphite</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#5C6470">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFDFD" stroke="#D6DADF"/>
+    <circle cx="34" cy="58" r="12" fill="#55677B" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#55677B"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#24292F" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#5C6470" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#55677B"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFDFD" stroke="#D6DADF"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D6DADF"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#55677B"/>
+    <circle cx="200" cy="59" r="8" fill="#C7894F"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFDFD" stroke="#D6DADF"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#55677B"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFDFD"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#5C6470" opacity="0.7"/>
+  </g>
+  <g transform="translate(762,354)">
+    <rect width="230" height="150" rx="16" fill="#181B1F" stroke="#393F47"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E5E8EB">Calmora Graphite</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A5ADB6">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#25292F" stroke="#393F47"/>
+    <circle cx="34" cy="58" r="12" fill="#9DAABA" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#9DAABA"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E5E8EB" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A5ADB6" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#9DAABA"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#25292F" stroke="#393F47"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#393F47"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#9DAABA"/>
+    <circle cx="200" cy="59" r="8" fill="#E2AE7A"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#25292F" stroke="#393F47"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#9DAABA"/>
+    <circle cx="147" cy="113" r="5" fill="#25292F"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A5ADB6" opacity="0.7"/>
+  </g>
+  <g transform="translate(18,522)">
+    <rect width="230" height="150" rx="16" fill="#EFF1F6" stroke="#D5D9E5"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#222837">Calmora Midnight</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#5A6478">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFDFE" stroke="#D5D9E5"/>
+    <circle cx="34" cy="58" r="12" fill="#4660C4" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#4660C4"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#222837" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#5A6478" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#4660C4"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D5D9E5"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D5D9E5"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#4660C4"/>
+    <circle cx="200" cy="59" r="8" fill="#C2669A"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFDFE" stroke="#D5D9E5"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#4660C4"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFDFE"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#5A6478" opacity="0.7"/>
+  </g>
+  <g transform="translate(266,522)">
+    <rect width="230" height="150" rx="16" fill="#171A22" stroke="#363D4D"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E4E7EE">Calmora Midnight</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A3ABBC">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#242834" stroke="#363D4D"/>
+    <circle cx="34" cy="58" r="12" fill="#879DF2" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#879DF2"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E4E7EE" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A3ABBC" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#879DF2"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#242834" stroke="#363D4D"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#363D4D"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#879DF2"/>
+    <circle cx="200" cy="59" r="8" fill="#E294C0"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#242834" stroke="#363D4D"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#879DF2"/>
+    <circle cx="147" cy="113" r="5" fill="#242834"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A3ABBC" opacity="0.7"/>
+  </g>
+  <g transform="translate(514,522)">
+    <rect width="230" height="150" rx="16" fill="#EFF2F2" stroke="#D4DCDD"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#212B2C">Calmora Forest</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#59676C">hell</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#FDFDFD" stroke="#D4DCDD"/>
+    <circle cx="34" cy="58" r="12" fill="#3F7A5A" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#3F7A5A"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#212B2C" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#59676C" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#3F7A5A"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#FDFDFD" stroke="#D4DCDD"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#D4DCDD"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#3F7A5A"/>
+    <circle cx="200" cy="59" r="8" fill="#B9873F"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#FDFDFD" stroke="#D4DCDD"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#3F7A5A"/>
+    <circle cx="147" cy="113" r="5" fill="#FDFDFD"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#59676C" opacity="0.7"/>
+  </g>
+  <g transform="translate(762,522)">
+    <rect width="230" height="150" rx="16" fill="#161C1C" stroke="#334041"/>
+    <text x="14" y="24" font-size="13" font-weight="600" fill="#E3E8E9">Calmora Forest</text>
+    <text x="216" y="24" font-size="11" text-anchor="end" fill="#A0AEB2">dunkel</text>
+    <rect x="12" y="36" width="100" height="100" rx="12" fill="#222A2C" stroke="#334041"/>
+    <circle cx="34" cy="58" r="12" fill="#6FB58E" opacity="0.18"/>
+    <circle cx="34" cy="58" r="6" fill="#6FB58E"/>
+    <rect x="24" y="80" width="70" height="7" rx="3.5" fill="#E3E8E9" opacity="0.8"/>
+    <rect x="24" y="94" width="48" height="6" rx="3" fill="#A0AEB2" opacity="0.7"/>
+    <rect x="24" y="112" width="34" height="14" rx="7" fill="#6FB58E"/>
+    <rect x="118" y="36" width="100" height="46" rx="12" fill="#222A2C" stroke="#334041"/>
+    <rect x="128" y="54" width="50" height="10" rx="5" fill="#334041"/>
+    <rect x="128" y="54" width="32" height="10" rx="5" fill="#6FB58E"/>
+    <circle cx="200" cy="59" r="8" fill="#E0B86E"/>
+    <rect x="118" y="90" width="100" height="46" rx="12" fill="#222A2C" stroke="#334041"/>
+    <rect x="128" y="106" width="26" height="14" rx="7" fill="#6FB58E"/>
+    <circle cx="147" cy="113" r="5" fill="#222A2C"/>
+    <rect x="162" y="109" width="46" height="7" rx="3.5" fill="#A0AEB2" opacity="0.7"/>
+  </g>
+</svg>

@@ -1,0 +1,143 @@
+# Calmora Beispiel-Dashboard (Raw-Konfiguration)
+# Einfügen: Einstellungen > Dashboards > Dashboard hinzufügen > "Neu beginnen"
+#           > Bearbeiten (Stift) > ⋮ > Raw-Konfigurationseditor > alles ersetzen.
+#
+# "sections"-Ansicht = passt sich automatisch an:
+#   Handy  -> 1 Spalte   |   Tablet -> 2 Spalten   |   PC/TV -> 3-4 Spalten
+# Es werden nur Standard-Karten verwendet (keine Extra-Installation nötig).
+
+title: Zuhause
+views:
+  - title: Übersicht
+    path: home
+    icon: mdi:home-heart
+    type: sections
+    max_columns: 4
+    theme: Calmora Ocean
+    badges:
+      - type: entity
+        entity: sun.sun
+        show_name: false
+    sections:
+      - type: grid
+        cards:
+          - type: heading
+            heading: Willkommen
+            icon: mdi:weather-partly-cloudy
+          - type: markdown
+            content: >
+              ### {% set h = now().hour %}{% if h < 11 %}Guten Morgen{% elif h < 18 %}Guten Tag{% else %}Guten Abend{% endif %} 👋
+
+              {{ now().strftime('%d.%m.%Y · %H:%M') }} Uhr
+            text_only: true
+
+      - type: grid
+        cards:
+          - type: heading
+            heading: Alexa
+            icon: mdi:account-voice
+          - type: tile
+            entity: input_select.alexa_geraet
+            name: Gerät
+            features_position: bottom
+            vertical: false
+            features:
+              - type: select-options
+            grid_options:
+              columns: full
+          - type: tile
+            entity: input_select.alexa_modus
+            name: Modus
+            features_position: bottom
+            vertical: false
+            features:
+              - type: select-options
+            grid_options:
+              columns: full
+          - type: entities
+            entities:
+              - entity: input_text.alexa_text
+                name: Was soll Alexa tun / sagen?
+            grid_options:
+              columns: full
+          - type: button
+            name: An Alexa senden
+            icon: mdi:send
+            show_state: false
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_dashboard_senden
+            grid_options:
+              columns: full
+              rows: 1
+          - type: heading
+            heading: Schnellbefehle
+            heading_style: subtitle
+          - type: button
+            name: Wetter
+            icon: mdi:weather-cloudy
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_senden
+              data:
+                text: Wie wird das Wetter heute
+                modus: Befehl
+            grid_options:
+              columns: 4
+              rows: 2
+          - type: button
+            name: Nachrichten
+            icon: mdi:newspaper-variant-outline
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_senden
+              data:
+                text: Spiele die Nachrichten
+                modus: Befehl
+            grid_options:
+              columns: 4
+              rows: 2
+          - type: button
+            name: Stopp
+            icon: mdi:stop-circle-outline
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_senden
+              data:
+                text: Stopp
+                modus: Befehl
+            grid_options:
+              columns: 4
+              rows: 2
+          - type: button
+            name: Essen ist fertig
+            icon: mdi:silverware-fork-knife
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_senden
+              data:
+                text: Das Essen ist fertig!
+                modus: Ansage
+            grid_options:
+              columns: 6
+              rows: 2
+          - type: button
+            name: Gute Nacht
+            icon: mdi:weather-night
+            tap_action:
+              action: perform-action
+              perform_action: script.alexa_senden
+              data:
+                text: Gute Nacht
+                modus: Routine
+            grid_options:
+              columns: 6
+              rows: 2
+
+      # Bereiche: wird automatisch mit deinen Räumen befüllt (siehe README),
+      # oder hier eigene Kacheln ergänzen.
+      - type: grid
+        cards:
+          - type: heading
+            heading: Räume
+            icon: mdi:floor-plan

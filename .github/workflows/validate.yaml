@@ -1,0 +1,33 @@
+name: Validate
+
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "0 3 * * 1"
+  workflow_dispatch:
+
+jobs:
+  hacs:
+    name: HACS
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: hacs/action@main
+        with:
+          category: theme
+
+  yaml:
+    name: YAML / Themes aktuell
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install yamllint
+      - name: Theme-Datei neu erzeugen und vergleichen
+        run: |
+          python tools/build_themes.py
+          git diff --exit-code themes/
+      - run: yamllint -d "{extends: relaxed, rules: {line-length: disable}}" themes/

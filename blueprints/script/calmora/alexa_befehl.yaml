@@ -1,0 +1,42 @@
+blueprint:
+  name: "Calmora: Alexa-Befehl"
+  description: >
+    Ein fester Alexa-Befehl als Skript - ideal für Buttons im Dashboard.
+    "Befehl" wird ausgeführt, als hättest du ihn zu Alexa gesagt.
+    Benötigt die Integration "Alexa Media Player".
+  domain: script
+  source_url: https://github.com/OWNER/calmora-themes/blob/main/blueprints/script/calmora/alexa_befehl.yaml
+  input:
+    geraet:
+      name: Echo-Gerät
+      selector:
+        entity:
+          integration: alexa_media
+          domain: media_player
+    befehl:
+      name: Befehl / Text
+      description: z.B. "Spiele Radio Bob", "Schalte das Licht im Flur ein"
+      selector:
+        text:
+    art:
+      name: Art
+      default: custom
+      selector:
+        select:
+          options:
+            - label: Befehl ausführen
+              value: custom
+            - label: Routine starten (Name der Alexa-Routine)
+              value: routine
+            - label: Sound abspielen (Sound-ID)
+              value: sound
+
+mode: queued
+
+sequence:
+  - action: media_player.play_media
+    target:
+      entity_id: !input geraet
+    data:
+      media_content_type: !input art
+      media_content_id: !input befehl

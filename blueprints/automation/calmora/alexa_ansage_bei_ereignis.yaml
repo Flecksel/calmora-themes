@@ -1,0 +1,87 @@
+blueprint:
+  name: "Calmora: Alexa-Ansage bei Ereignis"
+  description: >
+    Lässt Alexa etwas sagen oder ansagen, wenn sich ein Zustand ändert
+    (z.B. Türklingel, Waschmaschine fertig, Fenster offen).
+    Benötigt die Integration "Alexa Media Player".
+  domain: automation
+  source_url: https://github.com/OWNER/calmora-themes/blob/main/blueprints/automation/calmora/alexa_ansage_bei_ereignis.yaml
+  input:
+    ausloeser:
+      name: Auslöser-Entität
+      selector:
+        entity: {}
+    zustand:
+      name: Neuer Zustand
+      description: z.B. "on", "off", "open". Leer = jede Änderung.
+      default: ""
+      selector:
+        text:
+    geraete:
+      name: Echo-Gerät(e)
+      selector:
+        entity:
+          integration: alexa_media
+          domain: media_player
+          multiple: true
+    text:
+      name: Text
+      default: "Achtung, {{ trigger.to_state.name }} ist jetzt {{ trigger.to_state.state }}."
+      selector:
+        text:
+          multiline: true
+    modus:
+      name: Art
+      default: announce
+      selector:
+        select:
+          options:
+            - label: Ansage (mit Gong)
+              value: announce
+            - label: Sprechen (ohne Gong)
+              value: tts
+    ruhezeit:
+      name: Nicht stören zwischen
+      description: Keine Ansagen zwischen diesen Uhrzeiten (gleiche Zeit = immer an)
+      default: "22:00:00"
+      selector:
+        time: {}
+    ruhezeit_ende:
+      name: ... und
+      default: "07:00:00"
+      selector:
+        time: {}
+
+mode: queued
+max_exceeded: silent
+
+triggers:
+  - trigger: state
+    entity_id: !input ausloeser
+
+variables:
+  zustand: !input zustand
+  von: !input ruhezeit
+  bis: !input ruhezeit_ende
+
+conditions:
+  - condition: template
+    value_template: >
+      {{ trigger.to_state is not none and trigger.from_state is not none
+         and trigger.to_state.state != trigger.from_state.state
+         and trigger.to_state.state not in ['unavailable', 'unknown']
+         and (zustand == '' or trigger.to_state.state == zustand) }}
+  - condition: template
+    value_template: >
+      {% set t = now().strftime('%H:%M:%S') %}
+      {% if von == bis %}true
+      {% elif von < bis %}{{ not (von <= t < bis) }}
+      {% else %}{{ not (t >= von or t < bis) }}{% endif %}
+
+actions:
+  - action: notify.alexa_media
+    data:
+      message: !input text
+      target: !input geraete
+      data:
+        type: !input modus

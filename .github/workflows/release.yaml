@@ -1,0 +1,18 @@
+name: Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  zip:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: cd themes && zip -r ../calmora-themes.zip .
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: calmora-themes.zip
