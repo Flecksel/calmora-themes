@@ -5,7 +5,7 @@ blueprint:
     "Befehl" wird ausgeführt, als hättest du ihn zu Alexa gesagt.
     Benötigt die Integration "Alexa Media Player".
   domain: script
-  source_url: https://github.com/OWNER/calmora-themes/blob/main/blueprints/script/calmora/alexa_befehl.yaml
+  source_url: https://github.com/Flecksel/calmora-themes/blob/main/blueprints/script/calmora/alexa_befehl.yaml
   input:
     geraet:
       name: Echo-Gerät

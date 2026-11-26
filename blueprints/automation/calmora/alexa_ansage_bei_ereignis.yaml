@@ -5,7 +5,7 @@ blueprint:
     (z.B. Türklingel, Waschmaschine fertig, Fenster offen).
     Benötigt die Integration "Alexa Media Player".
   domain: automation
-  source_url: https://github.com/OWNER/calmora-themes/blob/main/blueprints/automation/calmora/alexa_ansage_bei_ereignis.yaml
+  source_url: https://github.com/Flecksel/calmora-themes/blob/main/blueprints/automation/calmora/alexa_ansage_bei_ereignis.yaml
   input:
     ausloeser:
       name: Auslöser-Entität

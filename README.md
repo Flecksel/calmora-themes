@@ -1,7 +1,7 @@
 # Calmora Themes für Home Assistant
 
 [![HACS Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz/)
-[![Validate](https://github.com/OWNER/calmora-themes/actions/workflows/validate.yaml/badge.svg)](https://github.com/OWNER/calmora-themes/actions/workflows/validate.yaml)
+[![Validate](https://github.com/Flecksel/calmora-themes/actions/workflows/validate.yaml/badge.svg)](https://github.com/Flecksel/calmora-themes/actions/workflows/validate.yaml)
 
 Ruhige, augenfreundliche Themes in **8 Farben**, jeweils mit **hellem und dunklem Modus**.
 Weiche Kontraste, abgerundete Karten, dezente Schatten – passt sich automatisch an Handy, Tablet, PC und Wandtablet an.
@@ -25,7 +25,7 @@ Weiche Kontraste, abgerundete Karten, dezente Schatten – passt sich automatisc
 
 ### Über HACS (empfohlen)
 
-[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=OWNER&repository=calmora-themes&category=theme)
+[![In HACS öffnen](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=Flecksel&repository=calmora-themes&category=theme)
 
 1. HACS → ⋮ → **Benutzerdefinierte Repositories** → URL dieses Repos, Typ **Theme**
 2. „Calmora Themes“ suchen → **Herunterladen**
@@ -131,9 +131,9 @@ Im Dashboard gibt es eine Alexa-Karte: Gerät wählen → Modus wählen → Text
 dazu Schnellbefehle (Wetter, Nachrichten, Stopp, „Essen ist fertig“, „Gute Nacht“).
 
 ### Blueprints
-- [![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FOWNER%2Fcalmora-themes%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fcalmora%2Falexa_ansage_bei_ereignis.yaml)
+- [![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FFlecksel%2Fcalmora-themes%2Fblob%2Fmain%2Fblueprints%2Fautomation%2Fcalmora%2Falexa_ansage_bei_ereignis.yaml)
   **Alexa-Ansage bei Ereignis** – z.B. Klingel, Waschmaschine, Fenster offen; mit Nicht-stören-Zeit
-- [![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FOWNER%2Fcalmora-themes%2Fblob%2Fmain%2Fblueprints%2Fscript%2Fcalmora%2Falexa_befehl.yaml)
+- [![Import](https://my.home-assistant.io/badges/blueprint_import.svg)](https://my.home-assistant.io/redirect/blueprint_import/?blueprint_url=https%3A%2F%2Fgithub.com%2FFlecksel%2Fcalmora-themes%2Fblob%2Fmain%2Fblueprints%2Fscript%2Fcalmora%2Falexa_befehl.yaml)
   **Alexa-Befehl** – fester Befehl als Skript, perfekt für Buttons
 
 ---
