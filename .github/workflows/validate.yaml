@@ -30,4 +30,6 @@ jobs:
         run: |
           python tools/build_themes.py
           git diff --exit-code themes/
-      - run: yamllint -d "{extends: relaxed, rules: {line-length: disable}}" themes/
+      - name: YAML prüfen
+        run: |
+          yamllint -d "{extends: relaxed, rules: {line-length: disable}}" themes/
